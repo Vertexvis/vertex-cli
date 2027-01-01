@@ -28,7 +28,7 @@
     "@vertexvis/api-client-node": "^0.33.2",
     "archiver": "^7.0.1",
     "cli-ux": "^5.6.7",
-    "fast-xml-parser": "^3.21",
+    "fast-xml-parser": "^5.12",
     "fs-extra": "^10.1.0",
     "p-limit": "^3.1",
     "tslib": "2.8.1"
